@@ -49,3 +49,6 @@ Install QT4 Designer:
 
     sudo apt-get install python-qt4 qt4-designer
 
+Install .ui to .py file converter: 
+
+    sudo apt-get install python-qt4 qt4-designer
