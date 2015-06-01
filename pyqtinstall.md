@@ -46,5 +46,6 @@ Then build and install:
     make install
 
 Install QT4 Designer:
+
     sudo apt-get install python-qt4 qt4-designer
 
